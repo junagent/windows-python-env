@@ -1,0 +1,22 @@
+{
+  "name": "windows-python-env",
+  "displayName": "windows-python-env",
+  "description": "Windows Python 环境搭建与排障 — 代理、虚拟环境、pip 镜像、大包下载、子进程环境变量传递。当在 Windows 上配置 Python 开发环境、安装量化/AI 包、或排查 pip/代理问题时加载。",
+  "version": "1.0.0",
+  "author": {
+    "name": "junagent",
+    "github": "junagent"
+  },
+  "homepage": "https://github.com/junagent/windows-python-env",
+  "repository": "https://github.com/junagent/windows-python-env",
+  "license": "MIT",
+  "keywords": [
+    "windows-python-env",
+    "software-development",
+    "hermes",
+    "skill"
+  ],
+  "skills": [
+    "windows-python-env"
+  ]
+}

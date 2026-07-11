@@ -1,0 +1,23 @@
+{
+  "name": "windows-python-env-plugin",
+  "interface": {
+    "displayName": "windows-python-env"
+  },
+  "plugins": [
+    {
+      "name": "windows-python-env",
+      "source": {
+        "source": "local",
+        "path": "./skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "category": "software-development",
+      "skills": [
+        "windows-python-env"
+      ]
+    }
+  ]
+}
